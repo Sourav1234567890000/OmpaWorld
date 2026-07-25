@@ -1,0 +1,62 @@
+.waitlist {
+  background-color: #0a0f1e;
+  color: white;
+  padding: 80px;
+  text-align: center;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.title {
+  font-size: 36px;
+  font-weight: 800;
+  color: white;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #a0aec0;
+  margin-top: 12px;
+  margin-bottom: 40px;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.input {
+  padding: 14px 20px;
+  border-radius: 8px;
+  border: 1px solid rgba(255,255,255,0.15);
+  background-color: #161b27;
+  color: white;
+  font-size: 16px;
+  width: 320px;
+  outline: none;
+}
+
+.input::placeholder {
+  color: #a0aec0;
+}
+
+.btn {
+  padding: 14px 28px;
+  background-color: #f97316;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #ea6c0a;
+}
+
+.success {
+  color: #f97316;
+  font-size: 18px;
+  font-weight: 600;
+}

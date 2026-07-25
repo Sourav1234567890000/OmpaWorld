@@ -1,0 +1,111 @@
+.hero {
+  min-height: 100vh;
+  background-color: #0a0f1e;
+  color: white;
+  display: flex;
+  flex-direction: column;
+}
+
+.heroContent {
+  display: flex;
+  flex-direction: row;
+  flex: 1;
+  padding: 60px 80px;
+  gap: 40px;
+  align-items: center;
+}
+
+.heroText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.headline {
+  font-size: 48px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: white;
+}
+
+.subheadline {
+  font-size: 16px;
+  color: #a0aec0;
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.startShipping {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.startShipping:hover {
+  background-color: #1d4ed8;
+}
+
+.trackShipment {
+  background-color: transparent;
+  color: white;
+  border: 2px solid white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.trackShipment:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+.heroVisual {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heroImage {
+  width: 100%;
+  max-width: 560px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.heroStats {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 40px 80px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+.statBox {
+  text-align: center;
+}
+
+.statBox h3 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #f97316;
+}
+
+.statBox p {
+  font-size: 14px;
+  color: #a0aec0;
+  margin-top: 4px;
+}
